@@ -4,14 +4,6 @@ This repository presents selected website design and development projects associ
 
 > **Portfolio note:** Public website observations describe what was visible during documentation preparation. They do not, by themselves, verify the original implementation, backend architecture, integrations, performance results or ownership of individual deliverables. Exact project technology stacks are intentionally marked for confirmation until supplied by the project team.
 
-## Portfolio
-
-| Category  | Directory |
-|---|---:|---|
-| Shopify websites  | [`01-shopify-websites/`](./01-shopify-websites/) |
-| WordPress websites  | [`02-wordpress-websites/`](./02-wordpress-websites/) |
-| Custom web platforms  | [`03-custom-web-platforms/`](./03-custom-web-platforms/) |
-
 
 ## Project documentation
 
