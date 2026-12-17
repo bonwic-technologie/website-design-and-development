@@ -6,12 +6,12 @@ This repository presents selected website design and development projects associ
 
 ## Portfolio
 
-| Category | Projects | Directory |
+| Category  | Directory |
 |---|---:|---|
-| Shopify websites | 8 | [`01-shopify-websites/`](./01-shopify-websites/) |
-| WordPress websites | 4 | [`02-wordpress-websites/`](./02-wordpress-websites/) |
-| Custom web platforms | 15 | [`03-custom-web-platforms/`](./03-custom-web-platforms/) |
-| **Total** | **27** | |
+| Shopify websites  | [`01-shopify-websites/`](./01-shopify-websites/) |
+| WordPress websites  | [`02-wordpress-websites/`](./02-wordpress-websites/) |
+| Custom web platforms  | [`03-custom-web-platforms/`](./03-custom-web-platforms/) |
+
 
 ## Project documentation
 
