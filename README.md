@@ -84,7 +84,7 @@ Bonwic Technologies designs and builds websites and e-commerce stores for brands
   </tr>
   <tr>
     <td width="33%" valign="top"><a href="projects/ciscientists/README.md"><img src="assets/thumbnails/ciscientists.jpg" alt="CI Scientists" width="100%"></a><br><b><a href="projects/ciscientists/README.md">CI Scientists</a></b><br><sub>Pharma Consulting · India</sub><br><sub><a href="https://www.ciscientists.com/">ciscientists.com</a></sub></td>
-    <td width="33%" valign="top"><a href="projects/acme/README.md"><img src="assets/thumbnails/acme.jpg" alt="ACME Group" width="100%"></a><br><b><a href="projects/acme/README.md">ACME Group</a></b><br><sub>Clean Energy Conglomerate · India</sub><br><sub><a href="https://acme.in/">acme.in</a></sub></td>
+  
     <td width="33%" valign="top"><a href="projects/amandashieldsinteriors/README.md"><img src="assets/thumbnails/amandashieldsinteriors.jpg" alt="Amanda Shields Interiors" width="100%"></a><br><b><a href="projects/amandashieldsinteriors/README.md">Amanda Shields Interiors</a></b><br><sub>Interior Design · Canada</sub><br><sub><a href="https://www.amandashieldsinteriors.com/">amandashieldsinteriors.com</a></sub></td>
   </tr>
 </table>
@@ -120,7 +120,7 @@ Bonwic Technologies designs and builds websites and e-commerce stores for brands
 | 23 | [Dr. Shilpa Gupta](projects/drshilpagupta/README.md) | Mental Health / Personal Brand | India | Custom web platform | [drshilpagupta.com](https://drshilpagupta.com/) |
 | 24 | [Divya Modi](projects/divyamodi/README.md) | Personal Brand / Thought Leadership | India | Custom web platform | [divyamodi.com](https://divyamodi.com/) |
 | 25 | [CI Scientists](projects/ciscientists/README.md) | Pharma Consulting | India | Custom web platform | [ciscientists.com](https://www.ciscientists.com/) |
-| 26 | [ACME Group](projects/acme/README.md) | Clean Energy Conglomerate | India | Custom web platform | [acme.in](https://acme.in/) |
+
 | 27 | [Amanda Shields Interiors](projects/amandashieldsinteriors/README.md) | Interior Design | Canada | Custom web platform | [amandashieldsinteriors.com](https://www.amandashieldsinteriors.com/) |
 
 <a id="technologies"></a>
